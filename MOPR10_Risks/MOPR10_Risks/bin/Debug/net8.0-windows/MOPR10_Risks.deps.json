@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MOPR10_Risks/1.0.0": {
+        "runtime": {
+          "MOPR10_Risks.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MOPR10_Risks/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

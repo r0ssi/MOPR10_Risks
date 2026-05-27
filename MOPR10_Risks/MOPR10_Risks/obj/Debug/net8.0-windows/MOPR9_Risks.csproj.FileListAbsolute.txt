@@ -1,0 +1,16 @@
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\bin\Debug\net8.0-windows\MOPR9_Risks.exe
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\bin\Debug\net8.0-windows\MOPR9_Risks.deps.json
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\bin\Debug\net8.0-windows\MOPR9_Risks.runtimeconfig.json
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\bin\Debug\net8.0-windows\MOPR9_Risks.dll
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\bin\Debug\net8.0-windows\MOPR9_Risks.pdb
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.Form1.resources
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.csproj.GenerateResource.cache
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.AssemblyInfoInputs.cache
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.AssemblyInfo.cs
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.csproj.CoreCompileInputs.cache
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.dll
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\refint\MOPR9_Risks.dll
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.pdb
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\MOPR9_Risks.genruntimeconfig.cache
+C:\Users\bychk\source\repos\MOPR9_Risks\MOPR9_Risks\obj\Debug\net8.0-windows\ref\MOPR9_Risks.dll
